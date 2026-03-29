@@ -1,10 +1,11 @@
-# Prolog Lite
+# prolog_lite
 
-A zero-dependency Python CLI tool.
+prolog_lite: Minimal Prolog interpreter with backtracking.
+
+Single-file, zero-dependency Python CLI.
 
 ## Usage
 
 ```bash
-python prolog_lite.py test
-python prolog_lite.py demo
+python3 prolog_lite.py test
 ```
